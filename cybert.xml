@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <include name="default.xml" />
+
+  <remote name="cybert"
+          fetch="https://github.com/rahulsnair/" />
+  <remote name="lineage"
+          fetch="https://github.com/LineageOS/" />
+  <remote name="motorola-mediatek"
+          fetch="https://github.com/Motorola-MT6897-Devs/" />
+
+  <!-- Motorola Edge 60 Pro (cybert), experimental Android 16/TWRP port base -->
+  <project path="device/motorola/cybert"
+           name="android_device_motorola_cybert"
+           remote="cybert"
+           revision="lineage-23.0"
+           clone-depth="1000" />
+  <project path="device/motorola/cybert-kernel"
+           name="android_device_motorola_cybert-kernel"
+           remote="motorola-mediatek"
+           revision="lineage-23.0"
+           clone-depth="1000" />
+  <project path="vendor/motorola/cybert"
+           name="proprietary_vendor_motorola_cybert_bak"
+           remote="cybert"
+           revision="lineage-23.0"
+           clone-depth="1000" />
+  <project path="vendor/motorola/cybert-motcamera"
+           name="proprietary_vendor_motorola_cybert-motcamera"
+           remote="motorola-mediatek"
+           revision="lineage-23.0"
+           clone-depth="1000" />
+  <project path="vendor/mediatek/ims"
+           name="android_vendor_mediatek_ims"
+           remote="motorola-mediatek"
+           revision="lineage-23.0"
+           clone-depth="1000" />
+  <project path="hardware/motorola"
+           name="android_hardware_motorola"
+           remote="lineage"
+           revision="lineage-23.0"
+           clone-depth="1000" />
+  <project path="hardware/mediatek"
+           name="android_hardware_mediatek"
+           remote="lineage"
+           revision="lineage-23.0"
+           clone-depth="1000" />
+  <project path="device/mediatek/sepolicy_vndr"
+           name="android_device_mediatek_sepolicy_vndr"
+           remote="lineage"
+           revision="lineage-23.0"
+           clone-depth="1000" />
+</manifest>

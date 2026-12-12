@@ -34,3 +34,19 @@ The build target is dependent on the device, and should reflect the location of 
 - For android devices with weaver + omapi.
 - FDE decryption will not be supported in this branch.
 - Device makefile in the device tree and dependencies file should use the "twrp" prefix.
+
+### Experimental Motorola Edge 60 Pro support
+
+The `cybert.xml` manifest adds the Motorola Edge 60 Pro codename (`cybert`)
+device tree, proprietary blobs, kernel, and MediaTek/Lineage hardware
+dependencies. It is a starting point for a TWRP port, not a verified recovery
+build.
+
+Initialize this branch with the experimental device manifest:
+
+    repo init -u https://github.com/Thisisnotmyname12/platform_manifest_twrp_aosp.git -b twrp-16.0 -m cybert.xml
+    repo sync
+
+No TWRP product makefile is currently included. Do not flash an image built
+from this tree until the `twrp_cybert` target has been adapted, built, and
+tested on the device.
